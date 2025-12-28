@@ -1,0 +1,4 @@
+Requirements:
+-Python 3
+-Import OS librarie
+-Load "providers.txt" in the same folder than the "inventory_management.py"
